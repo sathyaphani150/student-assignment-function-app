@@ -1,0 +1,13 @@
+{
+    "total_submissions": 2,
+    "subject_wise_count": {
+        "Math": 1,
+        "Science": 1
+    },
+    "duplicate_assignment_links": {
+        "https://github.com/jack/project": [
+            "Jack",
+            "Rahul"
+        ]
+    }
+}
